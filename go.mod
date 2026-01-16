@@ -1,3 +1,3 @@
 module github.com/Lands-Horizon-Corp/go2ts
 
-go 1.24.4
+go 1.25.6
