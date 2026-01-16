@@ -1,3 +1,19 @@
+// Package go2ts converts Go structs to TypeScript interface definitions.
+//
+// It provides an easy way to generate TypeScript interfaces from Go struct types,
+// supporting nested structs, pointers, slices, maps, and JSON tags.
+//
+// Basic usage:
+//
+//	user := User{}
+//	ts := go2ts.Convert(user)
+//	fmt.Println(ts)
+//
+// For more control, use ConvertWithConfig:
+//
+//	config := go2ts.DefaultConfig()
+//	config.MaxDepth = 1
+//	ts := go2ts.ConvertWithConfig(user, config)
 package go2ts
 
 import (
